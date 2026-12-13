@@ -1,0 +1,20 @@
+{
+  "text": "A carousel of one picture.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-1.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "carousel"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

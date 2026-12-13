@@ -1,0 +1,20 @@
+{
+  "text": "Thank you to every maker who joined us: @maker1 @maker2 @maker3 @maker4 @maker5 @maker6 @maker7 @maker8 @maker9 @maker10 @maker11 @maker12 @maker13 @maker14 @maker15 @maker16 @maker17 @maker18 @maker19 @maker20 @maker21",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/market.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

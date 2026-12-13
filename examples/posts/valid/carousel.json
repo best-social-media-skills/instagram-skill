@@ -1,0 +1,31 @@
+{
+  "text": "3 ways to style one linen shirt this summer. Which one is yours?\n\n#linen #summerstyle",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000002",
+      "type": "video"
+    },
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000003",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "carousel",
+      "alt_text": "A white linen shirt worn open, tied and tucked in"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

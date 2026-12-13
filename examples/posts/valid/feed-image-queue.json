@@ -1,0 +1,21 @@
+{
+  "text": "Water your basil from below so the leaves stay dry. @greenthumbs has more tips like this.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    }
+  ],
+  "queue_id": "default",
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "text": "Made with four friends.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/table.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed",
+      "collaborators": [
+        "ann",
+        "bo",
+        "cleo",
+        "dan"
+      ]
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

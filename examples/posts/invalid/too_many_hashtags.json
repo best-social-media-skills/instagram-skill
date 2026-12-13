@@ -1,0 +1,20 @@
+{
+  "text": "Weekend market highlights #market1 #market2 #market3 #market4 #market5 #market6 #market7 #market8 #market9 #market10 #market11 #market12 #market13 #market14 #market15 #market16 #market17 #market18 #market19 #market20 #market21 #market22 #market23 #market24 #market25 #market26 #market27 #market28 #market29 #market30 #market31",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/market.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

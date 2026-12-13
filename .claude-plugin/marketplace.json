@@ -1,0 +1,20 @@
+{
+  "name": "instagram-skill",
+  "owner": {
+    "name": "SocialAPI",
+    "url": "https://social-api.ai"
+  },
+  "metadata": {
+    "description": "Writes, checks offline, previews and publishes Instagram posts, Reels, carousels and Stories through SocialAPI.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "instagram-skill",
+      "source": "./",
+      "description": "Writes, checks offline, previews and publishes Instagram posts, Reels, carousels and Stories through SocialAPI.",
+      "category": "productivity",
+      "homepage": "https://github.com/best-social-media-skills/instagram-skill"
+    }
+  ]
+}

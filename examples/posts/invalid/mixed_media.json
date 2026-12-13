@@ -1,0 +1,25 @@
+{
+  "text": "A container made outside SocialAPI, with a photo next to it.",
+  "media": [
+    {
+      "source_type": "platform_attachment_id",
+      "source": "17895695668004550",
+      "type": "video"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/photo.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "carousel"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

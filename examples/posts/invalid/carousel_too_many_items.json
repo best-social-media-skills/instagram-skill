@@ -1,0 +1,70 @@
+{
+  "text": "Eleven looks from the spring collection.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-1.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-2.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-3.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-4.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-5.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-6.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-7.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-8.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-9.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-10.jpg",
+      "type": "image"
+    },
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/look-11.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "carousel"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

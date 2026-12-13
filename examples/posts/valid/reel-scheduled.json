@@ -1,0 +1,20 @@
+{
+  "text": "Behind the scenes of our spring shoot. Full collection on Saturday.",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "video"
+    }
+  ],
+  "scheduled_at": "2030-04-02T09:00:00+02:00",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID",
+      "platform_data": {
+        "content_type": "reel",
+        "thumb_offset": 1500
+      }
+    }
+  ]
+}

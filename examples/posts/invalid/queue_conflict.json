@@ -1,0 +1,22 @@
+{
+  "text": "Doors open at 9:00.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/doors.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed"
+    }
+  },
+  "queue_id": "default",
+  "scheduled_at": "2030-04-02T07:00:00Z",
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

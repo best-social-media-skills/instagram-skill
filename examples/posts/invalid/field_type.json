@@ -1,0 +1,21 @@
+{
+  "text": "How we shape a rye loaf.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/rye-loaf.mp4",
+      "type": "video"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "reel",
+      "share_to_feed": "yes"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

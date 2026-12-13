@@ -1,0 +1,21 @@
+{
+  "text": "Fresh sourdough out of the oven at 7:00 every morning this week. Come early: the first batch goes fast.\n\n#sourdough #bakery",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed",
+      "alt_text": "Six round sourdough loaves cooling on a wooden board"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

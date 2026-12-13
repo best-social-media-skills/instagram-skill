@@ -1,0 +1,21 @@
+{
+  "text": "Doors open at 9:00.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/doors.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed",
+      "alt_text": "A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street. A blue wooden door with a brass handle, half open on a sunny street."
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

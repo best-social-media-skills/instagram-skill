@@ -1,0 +1,26 @@
+{
+  "text": "How we shape a rye loaf, from bowl to basket.\n\nSave it for your next bake. #ryebread #breadmaking",
+  "media": [
+    {
+      "source_type": "media_id",
+      "source": "00000000-0000-4000-8000-000000000001",
+      "type": "video"
+    }
+  ],
+  "first_comment": "Which loaf should we film next?",
+  "platform_data": {
+    "instagram": {
+      "content_type": "reel",
+      "share_to_feed": true,
+      "cover_url": "https://example.com/media/rye-cover.jpg",
+      "collaborators": [
+        "greenmill"
+      ]
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

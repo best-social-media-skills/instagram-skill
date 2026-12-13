@@ -1,0 +1,20 @@
+{
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/doors.jpg",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "stories",
+      "location_id": "110506962309835"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "text": "Our new logo. Instagram takes JPEG images only.",
+  "media": [
+    {
+      "source_type": "url",
+      "source": "https://example.com/media/logo.png",
+      "type": "image"
+    }
+  ],
+  "platform_data": {
+    "instagram": {
+      "content_type": "feed"
+    }
+  },
+  "targets": [
+    {
+      "account_id": "acc_YOUR_ACCOUNT_ID"
+    }
+  ]
+}
